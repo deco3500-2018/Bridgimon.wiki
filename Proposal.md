@@ -11,7 +11,7 @@
 ---
 
 # Plan of Work
-
+https://github.com/adam-p/markdown-here.wiki.git
 | Task        | Notes           | Due Date  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
