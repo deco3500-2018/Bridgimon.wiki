@@ -120,7 +120,8 @@ The specific information of a cultural information can be collected from researc
 ## APPENDIX
 
 Berry, J. W. “Acculturation and Adaptation in a New Society.” International Migration 30, no. s1 (n.d.): 69–85. https://doi.org/10.1111/j.1468-2435.1992.tb00776.x.
-Lin, Jun-Chi Gisela, and Jenny K. Yi. “Asian International Students’ Adjustment: Issues and Program Suggestions.” College Student Journal 31, no. 4 (1997): 473–79.        
+
+Smart [Julie F. & David W.]. (95, January 01 ). Acculturative Stress: The Experience of the Hispanic Immigrant. Retrieved From http://journals.sagepub.com/doi/10.1177/0011000095231003#articleCitationDownloadContainer 
 
 Museums Are Using to Preserve The Past Before Its Too Late http://theconversation.com/museums-are-using-virtual-reality-to-preserve-the-past-before-its-too-late-44600
 
