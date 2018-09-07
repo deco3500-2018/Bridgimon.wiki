@@ -74,15 +74,15 @@ In conclusion the team will be focusing to test the experience / feeling of the 
 
 |TASK                |NOTES                          |DATE                         |
 |----------------|-------------------------------|-----------------------------|
-|Proposal Document|           |7/9/18   
+|Proposal Document &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |           |7/9/18   
 |User Research|  Interviews with target users to further understand our domain space. Research on cultural events through the internet or perhaps papers. | Week 8 
-|Ideation & 1st Iteration Prototype| Mid-fid prototype using marvel          |Week 8 - 9
+|Ideation & 1st Iteration Prototype| Mid-fid prototype using Marvel          |Week 8 - 9
 |Class Stand-Ups #1| Type of evaluation that will be done are: Mid-fid prototype testing & Focus Groups         |20/9/18
 |Evaluation / User Testing |   Type of evaluation that will be done are: Horizontal Prototype Testing        |Week 9
 |2nd Iteration Prototype|Digital Prototype           |Week 9 - 11
 |Class Stand-Ups #2| Type of evaluation that will be done are: User testing (think aloud) to get a real time experience feeling. Heuristic evaluation with DECO3500 class members and perhaps tutors.          | Week 11 
 |Evaluation / User Testing|  Type of evaluation that will be done are: User Testing (think aloud) to get a real time experience feeling         |Week 11
-|3rd Iteration Prototype| Digital Prototype Version 2.0          |Week 11-13  
+|3rd Iteration Prototype| Digital Prototype Version 2.0          |Week 11-13 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  
 |Evaluation / User Testing|  Type of evaluation that will be done are: User Testing & Technology Acceptance Model (TAM)         |Week 12
 |Design Showcase|        |Week 13
                                                        
