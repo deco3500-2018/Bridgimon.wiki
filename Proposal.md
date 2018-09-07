@@ -1,8 +1,35 @@
-# Introduction
+# DECO3500 - TEAM BRIDGIMON - PROPOSAL
+  
+**Github URL:** https://github.com/deco3500-2018/Bridgimon/wiki 
 
----
+	Full Name: Taiki Koyama
+Program: Bachelor of InfoTech
+Email: taikikoyama0701@gmail.com
+Role(s): Designer
 
-# Domain/Problem Space
+	Full name: Nipun Amarasinghe 
+Program: Bachelor of InfoTech
+Email: nipunamarasinghe10@gmail.com
+Role(s): Team Leader, Programmer 
+
+	Full name: Luthfan Rasyad Maulana
+Program: Bachelor of InfoTech
+Email: ovan.maulana@gmail.com
+Role(s): Programmer, Designer
+
+	Full name: Ahmad Hilman Prasetya
+Program: Bachelor of InfoTech
+Email: ahilman.prasetya@gmail.com
+Role(s): Designer, User Researcher 
+
+## Introduction            
+The Bridgimon design team have chosen to work within the domain space of connecting across distance, focusing on the theme of cultural awareness. The team have challenged themselves to develop a new and innovative concept to solve a common issue known as acculturation. Through domain research we have singled out the issue of acculturation as an area that isn't designed heavily for. Our design team believes it can make a difference and provide a solution.  
+
+The following proposal document outlines the thought processes the behind the team decision making. It justifies why the design team chose to address the issue of acculturation in immigrants, highlighting studies and papers from domain research. It goes onto describe the proposed concept in detail. The team believes AR/VR technology is the way to go. A AR/VR experience showcasing a specific cultural event from around the world through categories such as food, clothing, etiquette or even the weather. An example of such event may be Chinese New Year celebrations. 
+
+The document also includes a plan of work. The team has included a detailed timetable on how they plan to go about their and accomplish its goals and objectives. Finally, each member has outlined their strengths and weakness and provided an overall team SCORE analysis. 
+
+## Domain/Problem Space                                                       
 Connecting across distances is the domain that we will be focusing on, with a theme of cultural awareness. The meaning of connecting across distances can mean many things have and many different contexts. One can perceive it as connecting people over physical distances, another can perceive it as bridging different generations and age groups. We talk about connecting across distances here in the sense that people who come from a certain cultural background may feel that they have an emotional distance between them and another person who comes from a different cultural background, despite having little or no physical distance between them. 
 
 This kind of behaviour is typically seen in migrants who, in the process of migration, dive into a whole new cultural situation compared to that of what they are used to and become a part of a non-dominant cultural group. According to the study by J. W. Berry, these migrants undergo the process of what is known as acculturation. Acculturation is the culture change that is the result of continuous first hand interaction between two different cultural groups. How people undergo acculturation is based on the strategies that they use which is referred to adaptation. Adaptation refers to both the strategies of one’s acculturation and also it’s outcomes. During this process, individuals have the potential to fall victim to acculturative stress. 
@@ -13,41 +40,86 @@ Without a doubt, in an ideal world, the acculturation of migrating people will a
 
 Further research into this domain would still need to be conducted, accompanied by interviews that would help us understand better what exactly would help in this process and how we can achieve these goals.
 
+## Design Opportunity/Concept
+Based on how domain research the team has developed a concept that centre around the themes of acculturation and assimilation. Learning about a new culture can be difficult. While traditional media delivers the required information, it lacks the immersive experience needed to feel truly connected from a culture on the other side of the world. This is why the concept this team has come up with is a VR/AR experience based on significant cultural events from around the world. Events such as Chinese New Year or Time Square in New York during New Years. Using VR/AR will allow us to make better use of the human senses. Rather than just text on a page and images on a screen, users can get a sense of scale, with immersive sound and 3D models. We want to develop a new way of absorbing information through immersion. Focusing on a culture and the events the help showcase its uniqueness. Further target research will allow us to refine our concept. At this stage we are undetermined on whether to implement AR or VR technology, however the team believes that this is a good starting point.
 
-# Design Opportunity / Concept
+The target audience for this concept it really quite broad. We are focusing on users that are looking to migrate overseas as this is what our domain research is based upon. However it has the potential to be used by anyone from tourists to teachers in the classroom for educational purposes.
 
----
+Cision Newswire reports on a VR experience done by the China Intercontinental Communication Center in Finland. They were one of the earliest organisations to introduce VR technology to the cultural industry in China. The Communication Centre aimed to teach Finnish people “...about China by high-tech virtual reality (VR) interaction” (Cision Newswire, 17 July 01). This was done on a large scale, involving a purpose built dome, costing big sums of money. Our project differs because we aim to bring the same technology into the home and make it more accessible to every day person. We can reduce costs for consumers by developing the concept on a mobile device. 
 
-# Plan of Work
-https://github.com/adam-p/markdown-here.wiki.git
+We want to differentiate our concept by adding a social aspect to the information. People can add their own food reviews and photos from visiting historical sites. The application itself will offer factual and up to date information, but users will be able to better connect with real stories from real people. 
 
-| Task        | Notes           | Due Date  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
----
+## Plan of Work
+The purpose of the work plan is to give the team members guidance to use the plan means to establish a objective for each phase. It will provide the opportunity for the team to organize the work to complete a project within a given amount of time. The objective of the work plan is to set a deadline for task that need to be done in each phase, this is meant for the team members to keep in track until the final prototype. The plan of work is appointed from week 7 until week 13 of the the semester, which is from september 3rd until October 19th. The work plan will be divided into 5 phase. The phases are strategic definition & preparation brief, data gathering and initial requirement, Ideate design, 1st prototype and Evaluation on 1st prototype, 2nd iteration prototype & Evaluation on 2nd prototype,Final iteration prototype & Evaluation on final prototype. All of the phases will be explained in detail below:
 
-# The Team
 
-### Taiki Koyama
+**1. Strategic definition & preparation brief (Week 6 -  7)**
+The first phase of the work will be strategic definition & preparation brief. First phase will be from week 6 - week 7. In the first phase of the project, the team will submit a proposal that contains the preparation of which domain space is the team going to choose and what kind of design opportunity the team sees to solve the issues in those space. The domain space that will be picked is based on the team member common interest, this is intended so that the team will excited and passionate in finding the product solution and developing it. The team also create a work plan to manage the development process that work as a guidance to reach the team objectives.
+ 
+**2. Data gathering & initial requirement (Week 7 - 8)**
+The second phase will be data gathering & initial requirement. Second phase will be from week 7 until week 8 of the semester. The team needs to gather information to be used as the initial requirement to identify which is the most unique, interesting and fancied cultural event by people and in each of the country. The first way of the data gathering will be through research of several cultural events on the internet and perhaps several papers. The data will also be gathered through conducting an interviews, the team approaches to interview the international house clubs and several international clubs in the University of Queensland to get information from wide range of people from different cultural background. The interview type will be a semi-structured interview. It is an interview that will be guided with a script but unique information will be covered in depth, this type of interview will balance the uniqueness / richness and replicability of information. The interview will be divided into two parts, first is focusing on the cultural events, and second will be focusing on the type of interaction that suits the best for it. The data gained will be used by the team to analyze the core problem and later turned it into insights that will be used to generate the idea. 
 
-### Nipun Amarasinghe
+**3. Ideate design, 1st prototype and Evaluation on 1st prototype (Week 8 -  9)**
+The third phase will be ideating the design, create the 1st prototype of the product and evaluating it. This phase will be on week 8 until week 9. After the team has successfully gathered initial information needed to understand the user needs, the insights will be use to define alternative product solution and to create the conceptual model of the product. The objective of the ideation is to get a design idea of the products that include the interaction, functional requirements, emotion, and impact for the users. The team will do a brainstorming to generate the idea, so that each team member can think freely and generate as many solution as possible. Through brainstorming, the team believes that it will explore our creativity and examine the challenges. The output of the brainstorming session is a final product idea that will be agreed on and chosen to be the product that the team will designing and work on through the semester. The idea will then turned into the 1st prototype. Instead of using a paper based prototype, the team thinks that go directly to a medium-fidelity prototype would be better. Since that the team thinks that paper based prototype is not the best way to illustrate the product  to the participants. The team will user marvell app, because now marvel app provide the platform to prototype a VR there. However if the team goes with the AR, we think that paper prototype would fit the AR prototype. It will all depends on the design direction the team will go for. The team will then evaluate the prototype through conducting med-fid prototype testing by asking the participants to do several task, while the facilitator in the end the participants will be asked several question regarding the prototype. The team will also try to have a focus group with some of the clubs from different country and also from the 1st class stand-up in workshop to brainstorm the idea and get information about the product itself. 
 
-### Ahmad Prasetya
 
-### Luthfan Rasyad Maulana
----
+**4. 2nd iteration prototype & Evaluation on 2nd prototype (Week 9 -  11)**
+Continuing from the previous phase, the team get information regarding the evaluation on the first prototype which is the paper prototype. The team will evaluate it and link it back to the conceptual model, does the data that have been gathered relates back to the conceptual model or not. The team will then revise the conceptual model if there is something that is not related and will then create a digital prototype out of it. In this phase, the team will iterate the prototype and turning the paper prototype into a digital prototype. The team will then use the information from previous valuation to apply it in the first digital prototype, which will focus on the MVP, which will delivers the main concept of the products. The prototype will then goes into another evaluation through user testing that will be conducted. The team will conduct Concurrent Think Aloud (CTA), this type of user testing will help the team to understand participants thought / experience / feeling as they go through the system and if the participants meet any issues. The test will discover real time experience and emotional responses. The participants will work through some task that is asked by the facilitator while they think aloud. The intention of using this is to get the immersive experience from the user on the product. However, some people may not talk that much while using the system so in the end the participant will receive some questions from the facilitator too. Both completion and errors will be noted by the facilitators. The team also thinks to conduct heuristic evaluation in the 2nd stand-ups if it is possible. However, if the team did not found any design experts then the team will ask the tutors and classmates to act as the design experts. The test will determine whether our product interface meets the standard of usability or not, and this test is based on the usability principle.
 
-# SCORE Analysis
 
----
+**5. Final iteration prototype & Evaluation on final prototype (Week 11 - 13)**
+The last phase of the work plan is going to be final iteration of the prototype and evaluating it again. The team will re-evaluate the previous prototype and see whether is there any interface or system functionalities that need to be change in order to match with the users mental model. In this phase, the prototype that the team is going to develop is the final prototype and it has to include all of the of the features. This final prototype will also be used to be the proof-of-concept that the team must submit in the end of the semester. However, along the way the team needs to conduct last evaluation on the prototype before submitting it. The team will conduct a user testing on the final prototype which is a Concurrent Think Aloud, to get a real-time response on the user feelings and experience. Another test that the team will conduct is a Technology Acceptance Model, which will measures whether the technology that the team has developed is accepted and ready to be used by the users. The team thinks that TAM analysis is needed for our product evaluation because TAM analysis is a measurement that based on the ease of use and usefulness that influence users attitude on using the system. The users will be asked to fill in a question that will be answered quantitatively in range of 1 to 5 of strongly disagree to strongly agree. There are 4 kind of topic that will be covered in the question, that will include perceived usefulness, perceived ease of use, attitude, intention to use. The analysis will count whether users are accepting the new technology implemented or not. And at the end of the semester on week 13, there will be a showcase to promote and show the final prototype. The team will also use this session to get a feedback from fellow classmates through a survey. That will help the prototype to further be developed in the future.
+                
+In conclusion the team will be focusing to test the experience / feeling of the user while not forgetting the usability & interface of our products. This evaluation is intended to match the user mental model with the conceptual model of our products. However the plan of work will be adjustable if unforeseen events occurs, and the team need to change the plan as needed. 
 
-# APPENDIX
+|TASK                |NOTES                          |DATE                         |
+|----------------|-------------------------------|-----------------------------|
+|Proposal Document|           |7/9/18   
+|User Research|  Interviews with target users to further understand our domain space. Research on cultural events through the internet or perhaps papers. | Week 8 
+|Ideation & 1st Iteration Prototype| Mid-fid prototype using marvel          |Week 8 - 9
+|Class Stand-Ups #1| Type of evaluation that will be done are: Mid-fid prototype testing & Focus Groups         |20/9/18
+|Evaluation / User Testing |   Type of evaluation that will be done are: Horizontal Prototype Testing        |Week 9
+|2nd Iteration Prototype|Digital Prototype           |Week 9 - 11
+|Class Stand-Ups #2| Type of evaluation that will be done are: User testing (think aloud) to get a real time experience feeling. Heuristic evaluation with DECO3500 class members and perhaps tutors.          | Week 11 
+|Evaluation / User Testing|  Type of evaluation that will be done are: User Testing (think aloud) to get a real time experience feeling         |Week 11
+|3rd Iteration Prototype| Digital Prototype Version 2.0          |Week 11-13  
+|Evaluation / User Testing|  Type of evaluation that will be done are: User Testing & Technology Acceptance Model (TAM)         |Week 12
+|Design Showcase|        |Week 13
+                                                       
+## The Team
+**Taiki Koyama**
+Strengths are an experience of a design process which includes creating interaction design concepts (Design), realizing design alternatives (Prototype), verifying and refining interaction design(Evaluate), and understanding user work and needs(Analyze).  I have experiences to create some application in a team with contributing by coding. Moreover, I am eager to learn AR/VR technologies.
+
+Weakness is my communication skill which is not enough to share own idea clearly comparing with a native English speaker. And also, I do not have experiences to create an application with AR and VR technology.
+
+Through this project, the weakness, communication skill, is expected to be overcome. Then making our team discussion more critical and designing an interesting product. And also, the ability to design and developing idea is expected to improve and creating AR/VR product.     
+   
+**Nipun Amarasinghe** 
+I have strengths in programming from my experience in past courses. During this course I hope to expand on my knowledge and expand into AR and VR technology. I am excited to branch into this new technology and programming style. A goal would to learn how to program AR and VR technology to a satisfactory level. 
+
+Weaknesses would have to come in the development of artwork and other resources involving programs such as Photoshop. However during this course I am not focusing too heavily on growing my design skills. Rather leaving this aspect to other, more capable, team mates. 
+
+**Ahmad Prasetya**
+Ahmad is an information technology student majoring in User Experience. Ahmad is experienced in designing a product using design thinking process and agile methodology and been working on several projects that required a coding skills in it. Ahmad use to work on the front-end development of a project. Most of ahmad strength is having a strong user experience design skills, which include ideating design from insights, interaction design, rapid prototyping, wireframing. Ahmad also have a good project management skills. However in most of the project, ahmad is not in charge of the user research and it makes it one of his weaknesses. By joining the team, Ahmad hopes to learn & gain his knowledge and skills in research. While also helping the design team in creating such a good product and help the coding team if they found some issues in the development process. Ahmad wants to use this projects as an opportunity for him to exercise his minimum skills in research which include interview, observation, contextual analysis, usability testing, collecting insights from data gathered and paper research to further developed his skills. He set a goal that by the end of the course, Ahmad is confident in conducting a research for another projects.
+
+**Luthfan Rasyad Maulana**
+Luthfan is a Information Technology student majoring in User Experience Design. He has had 3 years of programming experience prior to taking DECO3500 and feels that he is moderately comfortable in programming. However, he has absolutely no experience in AR/VR technology prior to taking the course, but is very open to learning new technologies along the progression on the course. He has also had experience in design, including research, critical thinking, problem solving, developing, evaluating, and testing, among others. 
+
+Luthfan keeps an open mind and is open to new experiences and likes to produce the best that he can. However he has the tendency to lose interest in something rather quickly. To add to that, Luthfan also tends to get emotional in dealing with certain situations. He is excited to work the his group mates and has felt comfortable with them up until this point. He feels however in some situations that he may have difficulty in conveying his ideas to the group in the future but will do the best he can to do so.
+
+## SCORE Analysis
+In this team, the strengths are that every team member has a basic knowledge of programming, and some members have the experience to create some services with the conceptual design process.  Moreover, every team member is eager to learn new skills such as AR and VR technologies. On the other hand, one of the challenges in this team is the lack of experiences or knowledge of AR and VR technologies. It is challenging to create a prototype with new skills. Some members who will create a prototype should take additional time to learn the new coding skills and must be able to use these technologies until starting creating a prototype with AR or VR technologies. In other words, if the prototype members face some problems in learning these new skills, the delay can affect to our project schedule and it can take much time. The prototype with AR or VR technologies can provide a strong impact on users to attract to our service and application, then it accelerates the cultural awareness. 
+
+Some team members have experience for a design project with design thinking process and user experience. They have iterated some projects with these steps, creating an idea, making a prototype, evaluating the concept, analysis feedback from user test, and improving concept design. This experience helps our project to develop our concept with prototypes and user tests. However, iterating a conceptual design process takes much time for one iteration. Therefore, our team must make a schedule effectively with dividing the tasks and every team members should be clear about what they should do. The effective design process can provide a better solution for the project challenges in limited time.
+
+During this project, our team strength is close to a target group. This project's target group usually face people who have different cultural backgrounds. Many international students in UQ can be included in this group. Fortunately, there are many international students and social groups in UQ. This feedback can be not effective in a specific case if every participant would answer differently. In this case, our team could not squeeze the next research. Therefore, we should research other social groups in Brisbane to collect effective feedbacks.
+
+The specific information of a cultural information can be collected from research on the Internet. However, the tremendous research result from the Internet must include unreliable resources. Therefore, the research resources should be considered. In our domain/problem space, our project will focus on the emotional distance between the people who have different cultural backgrounds despite the physical distance being close. Our challenging is how our service or product can close the emotional distance and how it is measured because the emotional distance is quite ambiguous. Our team should be accurate how much understanding cultural background is necessary for solving the challenge, how to make people eager to learn other cultural backgrounds for filling the gap of the emotional distance, and what opportunities make people aware a new cultural background for these challenges.
+
+## APPENDIX
 
 Berry, J. W. “Acculturation and Adaptation in a New Society.” International Migration 30, no. s1 (n.d.): 69–85. https://doi.org/10.1111/j.1468-2435.1992.tb00776.x.
-
-Smart [Julie F. & David W.]. (95, January 01 ). Acculturative Stress: The Experience of the Hispanic Immigrant. Retrieved From http://journals.sagepub.com/doi/10.1177/0011000095231003#articleCitationDownloadContainer
+Lin, Jun-Chi Gisela, and Jenny K. Yi. “Asian International Students’ Adjustment: Issues and Program Suggestions.” College Student Journal 31, no. 4 (1997): 473–79.        
 
 Museums Are Using to Preserve The Past Before Its Too Late http://theconversation.com/museums-are-using-virtual-reality-to-preserve-the-past-before-its-too-late-44600
 
