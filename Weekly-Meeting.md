@@ -10,7 +10,22 @@ User test plan with the wireframe prototype.
 ## Week 11 Meeting (12/10/2018)
 Peer Programming
 
-## Week 11 Meeting (19/10/2018)
+## Week 12 Workshop (18/10/2018)
+This was the final workshop before the showcase on the following Wednesday. This gave us time to show the tutors for the last time our work and ask for feedback. The tutor we spoke to on this day was Craig. We received positive overall feedback from Craig and focused more about the use cases of our proposed application. We discussed the possibility of the use case being: 
+
+"Chris has just moved to Brisbane from his home country of China and is going through acculturation and adaptation. He is struggling to make friends with the locals because of the cultural distance between him and them. He finds iCulture on the app store and learns more about Australian culture and feels that the cultural gap between him and his Australian peers begin to shorten. He tells his peers about iCulture. They see the next upcoming Chinese event is Chinese New Year and they learn more about it through the application. Chris and his peers are able to open up so much more easily now that they know more about each other."
+
+This would be the use case that our prototype will follow and will mainly function towards. 
+
+Craig also gave us some specific suggestions such as:
+- For our app, show order of events in a chronological order, so it will be clearer for users.
+- For our showcase, we should: Introduce the problem, then the solution, then how we came about that solution as well as what methods we have done to design our solution, followed by a demonstration based on the user story we have prepared.
+
+We ended the discussion the poster that we should prepare for the showcase including the size and font size etc.
+
+
+## Week 12 Meeting (19/10/2018)
 Peer Programming
+
 
 
