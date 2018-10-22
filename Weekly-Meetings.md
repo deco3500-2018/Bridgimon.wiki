@@ -1,16 +1,28 @@
-## Week - Workshop (Thursday 30/08/2018)
+## Week 6 - Workshop (Thursday 30/08/2018)
 
 ![TestImage](https://github.com/deco3500-2018/Bridgimon/blob/master/40316858_252463275411921_8295270784335609856_n%20(1).jpg)
+
+## Week 7 - Workshop (Thursday 06/09/2018)
 
 ## Week 8 Meeting (Wednesday 12/09/2018)
 Interview plan.
 
+## Week 8 Meeting (Thursday 13/09/2018)
+-
+
 ## Week 9 Meeting (Wednesday 19/09/2018)
-Wireframe prototype plan.
+From the data gathered through the interview, the team do a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
+
+All team member was assigned to design specific application page that has been assigned to on a paper. It will then discussed again and combined by the designer to make the whole low-fidelity prototype. The design is transferred from a piece of paper to a computerised low-fidelity design by the designer.
+
+The low-fidelity prototype will then be used to evaluate the conceptual model of the system.
 
 ## Week 9 Stand-Up Meeting (Thursday 20/09/2018)
 - Feedback on Chinese new year interviews
+
 - Feedback on initial wireframe
+The initial wireframe feedback was good, the application accomplished to see the common traits among the data, like the immersions, events near you, food, and attractions. The feedback that needs to be considered is how the application serve that immersion, which way is best immersed the events to the users. Is it through a picture, video, VR, AR or what? So, a further research on which medium to use would be very beneficial for the team to strengthen the problem solution.
+
 - Feedback on user flow
 
 ## Week 10 Routine Meeting (1/10/2018)
