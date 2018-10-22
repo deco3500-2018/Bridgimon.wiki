@@ -1,9 +1,8 @@
 ## Week 6 - Workshop (Thursday 30/08/2018)
 
-![TestImage]
-(https://github.com/deco3500-2018/Bridgimon/blob/master/40316858_252463275411921_8295270784335609856_n%20(1).jpg)
-![TestImage]
-(https://github.com/deco3500-2018/Bridgimon/blob/master/40376910_272558830052870_8861764038531481600_n%20(1).jpg)
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:01.jpg)
+![Image02[(https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
+
 
 ## Week 7 - Workshop (Thursday 06/09/2018)
 
