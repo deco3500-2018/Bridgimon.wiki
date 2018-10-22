@@ -149,3 +149,34 @@ A: Videos that are shared or a forum. The forum would work as a platform to shar
 **Q: Do you think after learning this, would it make it easier to talk to people from different cultures than yourself?**
 A: Yes. Because people tend to get along with people that have something in common with them or share a certain knowledge together, so this kind of forum would really be helpful.
 
+### **Rachel (Singapore,Singapore)**
+
+**Q: What cultural event first comes to mind when you think of China?**
+A: lantern festival & Chinese new year
+
+**Q: Do you have any experience in attending?**
+A: never been to china to celebrate but the festivals were also celebrated at home country in Singapore
+
+**Q: Which of the following aspects about the event would you highlight? (Rating 1-5), Can you expand upon the each of the aspects?**
+A: 
+Attire - 4: Attire is quite important due to the fact that in Chinese tradition, we always symbolise red as prosperity. Wearing a red on the CNY is kind of needed
+
+food - 5: Food is essential during CNY since everybody will come for visiting and there are many CNY goodies that people will share while they have convo
+
+weather - 2: Weather does set the mood for the festival but people won't be discouraged to do the visiting just because of the bad weather
+
+emotional experience - 4: It is a joyous occasion that happened once in a year where all family members meet up. I guess it is important that people set the mood right
+
+atmosphere - 4: The atmosphere will be crowded since many people will be gathering together and loud i guess since people have their own convo within small groups
+
+timeline - 4: Its very difficult to discuss timeline since the festival usually last for the whole day
+
+**Q: What would you like to learn more about?**
+A: The culture habits when celebrating those events
+
+**Q: What do you think the best way to share your culture through technology to other people is?**
+A: a video that gives a good understanding and image of the events will best inform it to people
+
+**Q: Do you think after learning this, it would make yourself more open to different people**
+A: Yes, it will help me respect them by knowing their background culture
+
