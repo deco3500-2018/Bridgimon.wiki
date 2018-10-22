@@ -180,3 +180,114 @@ A: a video that gives a good understanding and image of the events will best inf
 **Q: Do you think after learning this, it would make yourself more open to different people**
 A: Yes, it will help me respect them by knowing their background culture
 
+### **Yong (Malaysia)**
+
+**Q: What cultural event first comes to mind when you think of China?**
+A: Chinese new year
+
+**Q: Do you have any experience in attending**
+A: Yes annually once a year, because i am from Malaysia and i have Chinese blood in me
+
+**Q: Which of the following aspects about the event would you highlight? (Rating 1-5), Can you expand upon the each of the aspects?**
+A: 
+Attire - 4: It is a tradition to wear red during Chinese New Year, because in our believe, red represent prosperity and brings luck. And avoid wearing black if possible because it will bring bad luck. But in the new generation nowadays it was not really stick with it because of the fashion trend and follow branded stuff.
+
+Food - 5: Food is one of the important aspect on that day. Because there is a dish where it has meaning behind of it, like the name of the dish will related to luck, prosperity, health and safety. Mandarin oranges are the best to represent Chinese New Year, where when we visit our relative, we will give mandarin oranges to each other.
+
+Weather - 2: Weather is not really a matter because the meaning of Chinese New Year, is to gather around with family in the house.
+
+Emotional Experience - 3: Feeling very excited and happy every year just to see how each friends and relatives have changed and grow up that has not been seen for a long time, and update each other about it.
+
+Atmosphere - 5: The atmosphere was very high as everyone talking to each other in the house, update each other how is their life been doing where they did not meet each other for a long time. Have some interactive games with the family members as well.
+
+Timeline on the day/night/other - 5: On morning it starts with readying our self early morning, when all family members arrived, we pray to our ancestors first with jostick and food. Each of us greet with other will a blessing where the children will get red packets filled with money as a blessing. After praying, we all sit down to eat together in a big group. After lunch, some relatives will go and visit other relatives while some will wait for other relatives to come to our house to visit. While at night, some them will play firecrackers outside the house while some stay indoor to rest and talk or play some games.
+
+**Q: What would you like to learn more about?**
+A: maybe the food, because each events in each country has their own unique & different food that represents the event
+
+**Q: What do you think the best way to share your culture through technology to other people is?**
+A: a picture of the food and a bit of information about it but not too long, because people are lazy to read
+
+**Q: Do you think after learning this, it would make yourself more open to different people?**
+A: yes, because i could talk a lot of things with them about food
+
+### **Ali (Jakarta, Indonesia)**
+
+**Q: What cultural event first comes to mind when you think of China?**
+A: Chinese new year
+
+**Q: Do you have any experience in attending?**
+A: No, never. I’ve heard about it but never attend it
+
+**Q: What would you like to learn more about?**
+A: The special food of those events
+
+**Q: What do you think the best way to share your culture through technology to other people is?**
+A: using a video, because it can tell people directly
+
+**Q: Do you think after learning this, it would make yourself more open to different people?**
+A: no, because food and open to others is not related
+
+### **Josh (Jakarta, Indonesia)**
+
+**Q: What cultural event first comes to mind when you think of China?**
+A: Chinese new year / dragon dance
+
+**Q: Do you have any experience in attending?**
+A: yes, when i was a kid my parents used to bring me to those kind of event
+
+**Q: Which of the following aspects about the event would you highlight? (Rating 1-5), Can you expand upon the each of the aspects?**
+A: 
+Attire - 4: from my experience, everybody always wears red attire. Maybe it symbolized something i don’t really know too
+
+Food - 1: I do not know any specific foo for this event
+
+Weather - 2: Weather back in my country is so hot, and that is why people are celebrating it in an indoor room or maybe at the morning and night
+
+Emotional Experience - 3: Feeling very excited and people are cheering
+
+Atmosphere - 5: The atmosphere was very high, all the Chinese people gathered and spread happiness to others 
+
+Timeline on the day/night/other - 5: the show begin when the dragon dance show is started, i think it is the main ceremony / the most attractive aspect of the events
+
+**Q: What would you like to learn more about?**
+A: the food, because each festival has their own special food 
+
+**Q: What do you think the best way to share your culture through technology to other people is?**
+A: informative website, because it can cover all the information needed like pictures, video, etc
+
+**Q: Do you think after learning this, it would make yourself more open to different people?**
+A: of course, because it help me know more about their cultural background it help me know the boundaries
+
+### **Farrel (Jakarta, Indonesia)**
+
+**Q: What cultural event first comes to mind when you think of China?**
+A: Chinese New Year
+
+**Q: Do you have any experience in attending?**
+A: No never, but i have seen the atmosphere of those event since a lot of people celebrate it
+
+**Q: Which of the following aspects about the event would you highlight? (Rating 1-5), Can you expand upon the each of the aspects?**
+A:
+Attire - 4: a lot of people wears sexy clothes, because Chinese clothes is so dressy
+
+Food - 2: i don't really know about their special food 
+
+Weather - 2: Chinese new year in my country identically happy when it is raining, because rain represent luckiness 
+
+Emotional Experience - 5: they all are very happy because most people got “angpao” which is a gift from their friends & family
+
+Atmosphere - 3: I only seen it in a mall, so it is very crowded especially when the dragon dance shows up
+
+Timeline on the day/night/other - 5: usually it is in the afternoon when people went to the mall
+
+**Q: What would you like to learn more about**
+A: the culture & history itself, because it is the main thing of the country it is what made the countries now
+
+**Q: What do you think the best way to share your culture through technology to other people is?**
+A: it is hard to learn a culture through a technology, but i think learning from other people is the best way to learn it. maybe a platform that connects people to learn about those thing is the best way.
+but if it is a history of a country maybe using an informative website that is trusted maybe from (wikipedia or china based website)
+
+**Q: Do you think after learning this, it would make yourself more open to different people?**
+A: yes of course, because we understand their culture and people, so we know each character of people from a different place and we could respect them even more.
+
