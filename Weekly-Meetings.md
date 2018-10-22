@@ -1,5 +1,6 @@
 ## Week - Workshop (Thursday 30/08/2018)
 [test](https://drive.google.com/open?id=1TZsV00ktsSOPs-baOtb3f710RSYsN3fO)
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 ## Week 8 Meeting (Wednesday 12/09/2018)
 Interview plan.
