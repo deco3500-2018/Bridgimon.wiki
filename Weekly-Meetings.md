@@ -1,7 +1,6 @@
 ## Week - Workshop (Thursday 30/08/2018)
 
-[[https://drive.google.com/open?id=1TZsV00ktsSOPs-baOtb3f710RSYsN3fO]]
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![TestImage](https://github.com/deco3500-2018/Bridgimon/blob/master/40316858_252463275411921_8295270784335609856_n%20(1).jpg)
 
 ## Week 8 Meeting (Wednesday 12/09/2018)
 Interview plan.
