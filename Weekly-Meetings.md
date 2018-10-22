@@ -1,7 +1,7 @@
 ## Week 6 - Workshop (Thursday 30/08/2018)
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:01.jpg)
-![Image02[(https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
 
 
 ## Week 7 - Workshop (Thursday 06/09/2018)
@@ -13,7 +13,10 @@ Interview plan.
 -
 
 ## Week 9 Meeting (Wednesday 19/09/2018)
+
 From the data gathered through the interview, the team do a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:02.jpg)
 
 All team member was assigned to design specific application page that has been assigned to on a paper. It will then discussed again and combined by the designer to make the whole low-fidelity prototype. The design is transferred from a piece of paper to a computerised low-fidelity design by the designer.
 
@@ -30,6 +33,9 @@ The initial wireframe feedback was good, the application accomplished to see the
 ## Week 10 Routine Meeting (1/10/2018)
 -
 ## Week 10 Workshop (4/10/2018)
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:02.jpg)
+![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:03.jpg)
 User test plan with the wireframe prototype.
 
 ## Week 11 Routine Meeting (Monday 08/10/2018)
