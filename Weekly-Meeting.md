@@ -3,14 +3,18 @@ Interview plan.
 
 ## Week 9 Meeting (19/09/2018)
 Wireframe prototype plan.
-
-## Week 10 Meeting (4/10/2018)
+## Week 10 Routine Meeting (1/10/2018)
+-
+## Week 10 Workshop (4/10/2018)
 User test plan with the wireframe prototype.
+## Week 11 Routine Meeting (Monday 08/10/2018)
+-
+## Week 11 Stand-Up Meeting (Thursday 11/10/2018)
 
-## Week 11 Meeting (12/10/2018)
+## Week 11 Meeting (Friday 12/10/2018)
 Peer Programming
 
-## Week 12 Workshop (18/10/2018)
+## Week 12 Workshop (Thurdays 18/10/2018)
 This was the final workshop before the showcase on the following Wednesday. This gave us time to show the tutors for the last time our work and ask for feedback. The tutor we spoke to on this day was Craig. We received positive overall feedback from Craig and focused more about the use cases of our proposed application. We discussed the possibility of the use case being: 
 
 "Chris has just moved to Brisbane from his home country of China and is going through acculturation and adaptation. He is struggling to make friends with the locals because of the cultural distance between him and them. He finds iCulture on the app store and learns more about Australian culture and feels that the cultural gap between him and his Australian peers begin to shorten. He tells his peers about iCulture. They see the next upcoming Chinese event is Chinese New Year and they learn more about it through the application. Chris and his peers are able to open up so much more easily now that they know more about each other."
@@ -24,7 +28,7 @@ Craig also gave us some specific suggestions such as:
 We ended the discussion the poster that we should prepare for the showcase including the size and font size etc.
 
 
-## Week 12 Meeting (19/10/2018)
+## Week 12 Meeting (Friday 19/10/2018)
 Peer Programming
 
 
