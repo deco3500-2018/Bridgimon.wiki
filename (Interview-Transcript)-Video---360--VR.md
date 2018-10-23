@@ -84,7 +84,7 @@ Its like I’m there but I’m not, its confusing, whats the meaning of life. it
 No, i don’t have
 It could help but maybe the 360 video would suit the best
 
-## User 5 & 6 Focus Group ——————— 
+## Focus Group of 3 people ——————— 
 Picture
 Using the picture is a bit tricky, because the content of the image have to  suits the information that wants to be delivered
 The usage of picture may help people to imagine the real events, it could make them imagine with their own brain about how the events is based on their expectation, but it could also gives miss perception
