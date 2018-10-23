@@ -10,9 +10,10 @@ Do you have any VR devices?
 Are VR devices troublesome and unnecessary for you?
 
 ## Insights:
-The images give the ability for the user to imagine the events in their own way
-360 video provides good immersion of the events as good as the VR
-A lot of people do not have VR
+* The images give the ability for the user to imagine the events in their own way
+* 360 video provides good immersion of the events as good as the VR
+* The video content must be good, and it must not be a long duration video because a lot of people felt dizzy watching it for a long time
+* A lot of people do not have VR. So, providing a 360 video is enough because it can also be attached to a VR.
 
 
 ## Interview transcripts
