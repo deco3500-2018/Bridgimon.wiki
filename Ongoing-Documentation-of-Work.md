@@ -1,16 +1,43 @@
-## Week 6 - Workshop (Thursday 30/08/2018)
+## Week 6 - INITIAL BRAINSTORM 
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:01.jpg)
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
 
+Initial brainstorming session went well. The team came up with the concept of developing an application for people to connect and share their culture with a focus on Christmas and how different cultures celebrate it. We also came up with a strategy on how we were going to go about our user interviews. 
 
-## Week 7 - Workshop (Thursday 06/09/2018)
+## Week 7 - CHANGE OF CONCEPT
 
-## Week 8 Meeting (Wednesday 12/09/2018)
-Interview plan.
+The team came to the conclusion that focusing on Christmas may be limiting. Within our own design team only two of our cultures celebrated Christmas so we changed to focusing on culturally significant events for each country/region. This way we are including more countries. For the duration of this project we have however decided to focus on Chinese New Year as a proof of concept.
 
-## Week 8 Meeting (Thursday 13/09/2018)
--
+## Week 8 - User Research (Interviews)
+
+**Link to Transcripts Here:** 
+
+### Purpose/Desired Outcome
+* Gain knowledge about the wants/needs of target users
+* Develop a strategy to best solve our problem
+
+### Common Themes
+When asked about which cultural event first came to mind when thinking of China, the majority answered of Chinese New Year which was expected but some also included other events such as Moon Festival and Dragon Boat Festival. We had the ambition of focusing on Chinese New Year for our mobile app as a proof of concept and this definitely helped reinforce this idea. 
+
+We wanted to know what information users would like from our concept and we found the list to be pretty standard. Topics included food, traditions, special attractions. 
+
+Something the team was debating about the best technology to use to enhance the user experience. We wanted know whether people thought that VR/AR, 360 degree video or the conventional images and video. We had the assumption that VR environment may be best however a common theme in our interviews was the idea that users had to experience that event in person for the best immersion. There is really no proper substitute for being there in person. As a result, we moved away from centralising our concept around an online experience but rather a platform for people to easily find these experience for themselves. Such as a restaurant that sells the traditional food sold during Chinese New Year. Even events or workshops for activities such as lion dancing, which has a significant link to this festival. A first hand experience is key.
+
+### Design Decisions 
+The team collated our notes and thus developed a list of features to implement in our design.
+ 
+**Food**
+* Restaurants in your area that serve that type of food
+ 
+**Attractions**
+* Events happening in your area
+* Clubs that run that activity
+* Share events
+ 
+**Cultural Sites**
+* Virtual Buddy – Connect with some over live stream that can tour you around a site
+
 
 ## Week 9 Meeting (Wednesday 19/09/2018)
 
