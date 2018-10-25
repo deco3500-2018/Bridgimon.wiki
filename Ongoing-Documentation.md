@@ -1,17 +1,17 @@
-## Week 6 - INITIAL BRAINSTORM 
+## Week 6 - Initial Brainstorm
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:01.jpg)
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
 
 Initial brainstorming session went well. The team came up with the concept of developing an application for people to connect and share their culture with a focus on Christmas and how different cultures celebrate it. We also came up with a strategy on how we were going to go about our user interviews. 
 
-## Week 7 - CHANGE OF CONCEPT
+## Week 7 - Team Meeting 
 
-The team came to the conclusion that focusing on Christmas may be limiting. Within our own design team only two of our cultures celebrated Christmas so we changed to focusing on culturally significant events for each country/region. This way we are including more countries. For the duration of this project we have however decided to focus on Chinese New Year as a proof of concept.
+Through further contemplation, the team came to the conclusion that focusing on Christmas may be limiting. Within our own design team, only two of our cultures celebrated Christmas so we changed to focusing on culturally significant events for each country/region. This way we are including more countries. For the duration of this project, we have however decided to focus on Chinese New Year as a proof of concept.
 
 ## Week 8 - User Research (Interviews)
 
-**Link to Transcripts Here:** 
+[**Interview Transcripts Available Here** ](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcripts)-Researching-Cultural-Events )
 
 ### Purpose/Desired Outcome
 * Gain knowledge about the wants/needs of target users
@@ -39,9 +39,10 @@ The team collated our notes and thus developed a list of features to implement i
 * Virtual Buddy – Connect with some over live stream that can tour you around a site
 
 
-## Week 9 Meeting (Wednesday 19/09/2018)
+## Week 8 - Team Meeting
 
-From the data gathered through the interview, the team do a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
+From the data gathered through the interview, the team had a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:01.jpg)
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:02.jpg)
 
@@ -49,24 +50,78 @@ All team members were assigned to design a specific application page that has be
 
 The low-fidelity prototype will then be used to evaluate the conceptual model of the system.
 
+## Week 9 - Wireframe User Testing 
+
+[Interview Transcript Available Here](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Wireframe-Testing  )
+
+### Purpose/Desired Outcome
+To determine whether interviewees can perform 3 tasks
+Ultimately determining how difficult it is to navigate the App
+
+* Task 1: Please find a video / food / attraction of Chinese New Year
+* Task 2: Can you please show me the events originating from China
+* Task 3: Let’s say you live in Toowong, Can you find an event celebrating Chinese New Year being held near where you live?
+
+### Common Themes
+Throughout all testing users were all able to complete the tasks asked of them. Some took longer and more difficulty than other however they all completed the task in the end. 
+
+**Users key comments included:**
+* “Events Near You” was hard to find
+* “Local Events” section shouldn’t be a in a different section
+* “The World” section was confusing. “I was not sure if those were events being held in China or they were events originating from China?” (User 2)
+
+**Users key suggestions included:**
+* Improved Colour Scheme
+* “The World” could be changed to “Events”
+* A search bar in the events page
+* Events near you could be offered a list format
+
+It was important that our Mobile App deliver the correct message and for the purpose of our concept to be clear. The team was pleased with the responses received as all users showed a great understanding on what we were trying to deliver.
+
 ## Week 9 - Stand-Up
 
-The initial wireframe feedback was good, the application accomplished to see the common traits among the data, like the immersions, events near you, food, and attractions. The feedback that needs to be considered is how the application serve that immersion, which way is best immersed the events to the users. Is it through a picture, video, VR, AR or what? So, a further research on which medium to use would be very beneficial for the team to strengthen the problem solution.
+The initial wireframe feedback was good from the tutors, the application accomplished to see the common traits among the data, like the immersions, events near you, food, and attractions. The feedback that needs to be considered is how the application serve that immersion, which way is best immersed the events to the users. Is it through a picture, video, VR, AR or what? So, a further research on which medium to use would be very beneficial for the team to strengthen the problem solution.
 
-## Week 10 Routine Meeting (1/10/2018)
--
-## Week 10 Workshop (4/10/2018)
+## Week 10 Workshop
+
+During the workshop we developed our testing plan for the upcoming set of interviews. 
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:01.jpg)
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:02.jpg)
 ![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:03.jpg)
-User test plan with the wireframe prototype.
 
-## Week 11 Routine Meeting (Monday 08/10/2018)
--
-## Week 11 Stand-Up Meeting (Thursday 11/10/2018)
-- Wireframe and VR Technologies testing feedback
-- Feedback for concept: Don't change the concept based what you got from the testing (how the sharing can go both ways), change how you frame it.
-- Feedback from tutors: we need to focus on content of the events, as of now we haven't showed enough content in our wireframe
+
+## Week 11 - User testing
+
+### Purpose/Desired Outcome
+* Showcase the event through images, video, 360 video and Google Cardboard
+* To determine the most suitable virtual experience that would substitute being there in person
+
+### Common Themes
+**Photo**
+
+Feedback showed that a picture only helps people to better imagine what is it like being there. It lacks in helping with the immersive process.
+
+**Video**
+
+Users were more pleased with the video content. Stating that they prefered video over photo’s because it gave them more information about the event. It included more of the senses and therefore gave more of an immersive experience. A key point was that immersive was dependant on the quality of the video. If the video was high quality it was more appealing to user’s and made them want to attend the event in person. 
+
+**360 Video**
+
+360 videos gave the user the freedom to see what they wanted. It gave them the means to focus on something specific that was going on and appealed to them. Naturally the ability to look around gave them a greater sense of immersion. 
+
+**Google Cardboard (VR Headset)**
+
+Google Cardboard was great in terms of immersion but side effects seemed to out way its effectiveness. Many users complained about feeling dizzy after the use of Google Cardboard. Also another barrier was that the majority of people don’t own Google Cardboard or any type of VR headset. The cost and hassle of this was enough to turn people away.
+
+### Design Decisions 
+From the interviews we have found that 360 video is the best method of immersion to use in a our mobile application. It is cost effective and available to everyone with a smartphone. Users can always view the program through a headset as well but we prefer to leave that up to their discretion.
+
+
+## Week 11 - Stand-Up 
+* Wireframe and VR Technologies testing feedback
+* Feedback for concept: Don't change the concept based what you got from the testing (how the sharing can go both ways), change how you frame it.
+* Feedback from tutors: we need to focus on content of the events, as of now we haven't showed enough content in our wireframe
 
 ## Week 11 Meeting (Friday 12/10/2018)
 Peer Programming
@@ -85,8 +140,8 @@ Craig also gave us some specific suggestions such as:
 We ended the discussion the poster that we should prepare for the showcase including the size and font size etc.
 
 
-## Week 12 Meeting (Friday 19/10/2018)
-Peer Programming
+## Week 13 - Showcase
+The final showcase was a great success for us. Everyone was very nice and gave great compliments on your concept. We will be looking to make final adjustments before final submission.
 
 
 
