@@ -138,6 +138,9 @@ From wireframe feedback, our designer created the mockup.
 Start the prototype project with [Vue Cli](https://cli.vuejs.org/), which helped us to quickly develop the base of project. Using [Vue Router](https://router.vuejs.org/), create some base pages referencing Mockup, Home page, EventList page, EventCover page, EventInfo page, EventPage page, LocalEvent page. In this meeting, we shared the developing prototype tasks by these pages. After we created these base pages, we built and uploaded it on GitHub. Then we used the GitHub pages for the prototype being accessible on the Internet.
 
 
+![Image05](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/digitalPrototype.jpeg)
+
+
 ## Week 12 Workshop (Thursday 18/10/2018)
 This was the final workshop before the showcase on the following Wednesday. This gave us time to show the tutors for the last time our work and ask for feedback. The tutor we spoke to on this day was Craig. We received positive overall feedback from Craig and focused more about the use cases of our proposed application. We discussed the possibility of the use case being: 
 
