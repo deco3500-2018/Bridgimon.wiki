@@ -125,18 +125,17 @@ From the interviews we have found that 360 video is the best method of immersion
 * Feedback for concept: Don't change the concept based what you got from the testing (how the sharing can go both ways), change how you frame it.
 * Feedback from tutors: we need to focus on content of the events, as of now we haven't showed enough content in our wireframe
 
-## Week 11 Meeting (Friday 12/10/2018)
-Peer Programming
+## Week 11 - Proof of Concept Prototype(Friday 12/10/2018)
 
-* Mockup
+### Mockup
 From wireframe feedback, our designer created the mockup.
 
 ![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/mockup.png)
 
 
-* Digital prototype <br>
-Start the prototype project with [Vue Cli](https://cli.vuejs.org/), which helped us to quickly develop the base of project. Using [Vue Router](https://router.vuejs.org/), create some base pages referencing Mockup, Home page, EventList page, EventCover page, EventInfo page, EventPage page, LocalEvent page. In this meeting, we shared the developing prototype tasks by these pages. After we created these base pages, we built and uploaded it on GitHub. Then we used the GitHub pages for the prototype being accessible on the Internet.
+### Digital prototype  
 
+Start the prototype project with [Vue Cli](https://cli.vuejs.org/), which helped us to quickly develop the base of project. Using [Vue Router](https://router.vuejs.org/), create some base pages referencing Mockup, Home page, EventList page, EventCover page, EventInfo page, EventPage page, LocalEvent page. In this meeting, we shared the developing prototype tasks by these pages. After we created these base pages, we built and uploaded it on GitHub. Then we used the GitHub pages for the prototype being accessible on the Internet.
 
 ![Image05](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/digitalPrototype.jpeg)
 
