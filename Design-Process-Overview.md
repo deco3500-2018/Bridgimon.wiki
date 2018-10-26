@@ -1,6 +1,6 @@
 # Welcome to the Design Wiki of Team Bridgimon!
 
-** Promotional Material**
+## Promotional Material
 
 Promotional Poster: [Here](https://github.com/deco3500-2018/Bridgimon/wiki/Poster )  
 Promotional Brochure: [Here](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure )
@@ -33,7 +33,7 @@ The solution that we developed was the iCulture Mobile Application. The team des
 
 ## Design Process
 
-The team documented our progress for the duration of our project in our Wiki. This Wiki can be found me clicking on this link [https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation](here.)
+The team documented our progress for the duration of our project in our Wiki. This Wiki can be found me clicking on this link [here.]([https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation](here.))
 
 ## Team Workload Distribution  
 
