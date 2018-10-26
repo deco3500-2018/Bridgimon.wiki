@@ -27,6 +27,6 @@ The objective of the design process is to set a deadline for tasks that need to 
 
 Show the process by a timeline.
 
-## Sketch
+## Final Design
 
-Click ![Here](https://github.com/deco3500-2018/Bridgimon/blob/master/DECO3500-poster.36b99ed.jpg)
+![Here](https://github.com/deco3500-2018/Bridgimon/blob/master/DECO3500-poster.36b99ed.jpg)
