@@ -1,22 +1,21 @@
 # Welcome to the Design Wiki of Team Bridgimon!
 
-Our initial proposal can be found [here.](https://github.com/deco3500-2018/Bridgimon/wiki/Proposal)
+** Promotional Material**
 
-## Promotional Material 
-
+Promotional Poster: [Here](https://github.com/deco3500-2018/Bridgimon/wiki/Poster )  
+Promotional Brochure: [Here](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure )
 
 ## Proof of Concept Prototype
 
-Link to Proof of Concept Prototype: Here
+Link to Proof of Concept Prototype: 
 
 Instructions of Use:
 
 ## Project Summary
-### Problem Space
+**Problem Space**
 
 
-### Our Solution
-
+**Our Solution**
 
 ## Design Process
 
