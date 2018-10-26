@@ -93,6 +93,8 @@ During the workshop we developed our testing plan for the upcoming set of interv
 
 ## Week 11 - User testing
 
+[Interview Transcript Available Here](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR )
+
 ### Purpose/Desired Outcome
 * Showcase the event through images, video, 360 video and Google Cardboard
 * To determine the most suitable virtual experience that would substitute being there in person
