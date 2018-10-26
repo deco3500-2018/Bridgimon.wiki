@@ -159,3 +159,4 @@ The final showcase was a great success for us. Everyone was very nice and gave g
 
 
 
+![Design Showcase](https://github.com/deco3500-2018/Bridgimon/blob/8920a59c292704ce0faf570f7d0f59817698a0bb/20181024_181732.jpg)
