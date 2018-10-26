@@ -34,3 +34,7 @@ The objective of the design process is to set a deadline for tasks that need to 
 * Luthfan Maulana
 * Taiki Koyama
 * Nipun Amarasinghe
+
+## Final Design 
+
+![](https://github.com/deco3500-2018/Bridgimon/blob/master/brochure-deco3500.png)
