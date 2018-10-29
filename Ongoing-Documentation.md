@@ -160,10 +160,10 @@ The final showcase was a great success for us. Everyone was very nice and gave g
 
 ![image01](https://github.com/deco3500-
 2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-5.jpg)
-</br>
+
 ![image02](https://github.com/deco3500-
 2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-1.jpg)
-</br>
+
 ![image03](https://github.com/deco3500-
 2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-3.jpg)
 
