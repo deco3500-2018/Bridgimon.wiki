@@ -27,10 +27,20 @@ We manage to iterate the low-fidelity prototype. There are 3 main changes that w
 * Refinement on the events near you, food list, and attraction page to make it more intuitive and aesthetically pleasing for the users.
 
 The medium-fidelity prototype was created using Adobe XD to fasten the prototyping process since it offers good prototyping features.
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/XD-mockup.png)
 
 ## High - Fidelity Prototype
+After conducting usability testing on the medium-fidelity prototype, the team gathered information on things that need to be improved. The improvements include:
+* Changing the ambiguous word that is used in the application
+* Color scheme that will be used
+* Improving the Interface on Events Near you
+* Adding features to add the upcoming events to the calendar
+* Changing card view to Carousel card view in home-events page
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/HiFid.jpeg)
 
 ## Proof of Concept Prototype
+After done iterating it until the high-fidelity prototype, the team proceed to the coding development process. The prototype is using VueJS which helped quickly develop the base project. 
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/digitalPrototype.jpeg)
