@@ -15,7 +15,7 @@ From the persona that was made, the team is now able to create the task flow tha
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/flow.jpg)
 
 ## Low - Fidelity Prototype
-The task flow is then turned into a low-fidelity prototype
+The task flow is then turned into a low-fidelity prototype. The low-fidelity prototype is a fast and cheap way to visualize and point out the product flow.
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/lowfid.jpg)
 
