@@ -2,9 +2,9 @@
 [iCulture Proposal](https://github.com/deco3500-2018/Bridgimon/wiki/Proposal)
 
 # Research & Interviews
-[Cultural Events](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcripts)-Researching-Cultural-Events)
-[Wireframe Testing](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Wireframe-Testing)
-[360 Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR)
+* [Cultural Events](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcripts)-Researching-Cultural-Events)
+* [Wireframe Testing](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Wireframe-Testing)
+* [360 Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR)
 
 # Ongoing Documentation
 
