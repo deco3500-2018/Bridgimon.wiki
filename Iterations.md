@@ -10,13 +10,24 @@ Goals:
 Storyboard: Kim went to Australia to pursue his Bachelor degree. He originally comes from Thailand. Then he wants to make friends with new people in his new campus, but he struggles with it. He downloaded iCulture, and since then he's able to easily tell his friends about his background and culture.
 
 ## Task Flow
+The task flow is gathered from the interviews that were conducted to gather the initial requirements for cultural events. The data gathered were analyzed to find the same traits amongst the data, all the insights are then turned into the task flow and system requirements.
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/19-09-18:01.jpg)
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/flow.jpg)
 
 ## Low - Fidelity Prototype
+The task flow is then turned into a low-fidelity prototype
+
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/lowfid.jpg)
 
 ## Medium - Fidelity Prototype
+We manage to iterate the low-fidelity prototype. There are 3 main changes that were changed from the low-fidelity prototype to the medium-fidelity prototype. The changes are:
+
+* After conducting the A/B testing, we found that people prefer to have a carousel card than a world map. The main reason is not everyone is good at reading the world map, and it is easier for them to see/identify it through the carousel card. 
+* adding a trending page where it shows the most liked events around the world to give the users a suggestion on the hottest events that is happening that time and also suggestion on upcoming events that they might like. 
+* Refinement on the events near you, food list, and attraction page to make it more intuitive and aesthetically pleasing for the users.
+
+The medium-fidelity prototype was created using Adobe XD to fasten the prototyping process since it offers good prototyping features.
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/XD-mockup.png)
 
 ## High - Fidelity Prototype
