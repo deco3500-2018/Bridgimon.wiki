@@ -1,14 +1,12 @@
-## Persona, Storyboard Task Flow
+## Persona, Storyboard, and Task Flow
 Persona & Storyboard was gathered from the interviews that were conducted to gather the initial requirements for cultural events. The data gathered were analyzed to find the same traits amongst the data, all the insights are then turned into the task flow and system requirements. The data is used to create the persona & storyboard.
 
-### (William Duncan)
 Name: Kim Phan 
 Age: 19
 Occupation: Students
 Goals:
 * meet new friends around the world
 * seeking for a new experience
-
 Storyboard: Kim went to Australia to pursue his Bachelor degree. He originally comes from Thailand. Then he wants to make friends with new people in his new campus, but he struggles with it. He downloaded iCulture, and since then he's able to easily tell his friends about his background and culture.
 
 From the persona that was made, the team is now able to create the task flow that the users need. 
