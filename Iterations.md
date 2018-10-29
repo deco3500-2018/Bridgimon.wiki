@@ -1,9 +1,9 @@
-# Persona & Storyboard
+## Persona & Storyboard
 
-# Task Flow
+## Task Flow
 
-# Low - Fidelity Prototype
+## Low - Fidelity Prototype
 
-# Medium - Fidelity Prototype
+## Medium - Fidelity Prototype
 
-# High - Fidelity Prototype
+## High - Fidelity Prototype
