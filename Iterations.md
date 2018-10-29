@@ -2,8 +2,11 @@
 Persona & Storyboard was gathered from the interviews that were conducted to gather the initial requirements for cultural events. The data gathered were analyzed to find the same traits amongst the data, all the insights are then turned into the task flow and system requirements. The data is used to create the persona & storyboard.
 
 Name: Kim Phan 
+
 Age: 19
+
 Occupation: Students
+
 Goals:
 * meet new friends around the world
 * seeking for a new experience
