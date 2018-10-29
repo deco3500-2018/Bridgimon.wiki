@@ -7,8 +7,8 @@
 #### [360 Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR)
 
 # Ongoing Documentation
-#### [Weekly Meetings]
-#### [Mockups]
+#### [Weekly Meetings]()
+#### [Mockups]()
 
 # Promotional Material
 #### [Brochure](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure)
