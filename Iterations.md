@@ -1,3 +1,19 @@
+## Background Research
+* **Domain:** Connecting across distances
+* **Theme:** cultural awareness
+
+After conducting research, the group thinks that the problems that might be solved is connecting the bridge that appears on people who is new to a country. 
+
+**Problem:**
+
+The meaning of connecting across distances here is in the sense that people who come from a certain cultural background may feel that they have an emotional distance between them and another person who comes from a different cultural background, despite having little or no physical distance between them. This kind of behaviour is typically seen in migrants who, in the process of migration, dive into a whole new cultural situation compared to that of what they are used to and become a part of a non-dominant cultural group. These migrants undergo the process of what is known as acculturation. Acculturation is the culture change that is the result of continuous first-hand interaction between two different cultural groups.
+
+**Target Audience: **
+
+* Primary user - Migrants
+* Secondary user - Resident
+* Tertiary user - As soon as a set group of people begin using, other people around them will be affected in one way or another.
+
 ## Persona, Storyboard, and Task Flow
 Persona & Storyboard was gathered from the interviews that were conducted to gather the initial requirements for cultural events. The data gathered were analyzed to find the same traits amongst the data, all the insights are then turned into the task flow and system requirements. The data is used to create the persona & storyboard.
 
