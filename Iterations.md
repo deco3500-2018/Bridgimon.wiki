@@ -37,6 +37,7 @@ The task flow is then turned into a low-fidelity prototype. The low-fidelity pro
 ## Medium - Fidelity Prototype
 We manage to iterate the low-fidelity prototype. There are 3 main changes that were changed from the low-fidelity prototype to the medium-fidelity prototype. The changes are:
 
+* Changing the position of VR in into a new page, so it is easier for the users to identify it (changing it from the big placeholder in the image, to a new page)
 * After conducting the A/B testing, we found that people prefer to have a carousel card than a world map. The main reason is not everyone is good at reading the world map, and it is easier for them to see/identify it through the carousel card. 
 * adding a trending page where it shows the most liked events around the world to give the users a suggestion on the hottest events that is happening that time and also suggestion on upcoming events that they might like. 
 * Refinement on the events near you, food list, and attraction page to make it more intuitive and aesthetically pleasing for the users.
