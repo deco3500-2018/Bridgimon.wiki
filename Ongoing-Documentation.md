@@ -130,7 +130,7 @@ From the interviews we have found that 360 video is the best method of immersion
 ### Mockup
 From wireframe feedback, our designer created the mockup.
 
-![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/mockup.png)
+![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/HiFid.jpeg)
 
 
 ### Digital prototype  
