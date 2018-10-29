@@ -8,7 +8,7 @@
 
 # Ongoing Documentation
 #### [Weekly Meetings]()
-#### [Mockups]()
+#### [Iterations]()
 
 # Promotional Material
 #### [Brochure](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure)
