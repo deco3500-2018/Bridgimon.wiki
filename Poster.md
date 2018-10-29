@@ -29,4 +29,4 @@ Show the process by a timeline.
 
 ## Final Design
 
-![Here](https://github.com/deco3500-2018/Bridgimon/blob/master/DECO3500-poster.jpg)
+![Here](https://github.com/deco3500-2018/Bridgimon/blob/master/Bridgimon/iCulture/src/assets/Documentation/DECO3500-poster.jpg)
