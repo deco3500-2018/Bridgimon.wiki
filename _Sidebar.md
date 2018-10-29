@@ -9,7 +9,7 @@
 # Design Process
 #### [Overview](https://github.com/deco3500-2018/Bridgimon/wiki/Design-Process-Overview)
 #### [Weekly Meetings]()
-#### [Iterations]()
+#### [Iterations](https://github.com/deco3500-2018/Bridgimon/wiki/Iterations)
 
 # Promotional Material
 #### [Brochure](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure)
