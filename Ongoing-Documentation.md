@@ -44,7 +44,7 @@ The team collated our notes and thus developed a list of features to implement i
 From the data gathered through the interview, the team had a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/19-09-18:01.jpg)
-![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/19-09-18:02.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/flow.jpg)
 
 All team members were assigned to design a specific application page that has been assigned to on a paper. It will then discussed again and combined by the designer to make the whole low-fidelity prototype. The design is transferred from a piece of paper to a computerised low-fidelity design by the designer.
 
