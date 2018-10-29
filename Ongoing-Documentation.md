@@ -1,7 +1,7 @@
 ## Week 6 - Initial Brainstorm
 
-![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:01.jpg)
-![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/30-08-18:02.jpg)
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/30-08-18:01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/30-08-18:02.jpg)
 
 Initial brainstorming session went well. The team came up with the concept of developing an application for people to connect and share their culture with a focus on Christmas and how different cultures celebrate it. We also came up with a strategy on how we were going to go about our user interviews. 
 
@@ -43,8 +43,8 @@ The team collated our notes and thus developed a list of features to implement i
 
 From the data gathered through the interview, the team had a group discussion to see the common traits amongst the data and from that, the team ideate the most ideal solution for the users. The team decided to create an application that could provide the cultural events immersion as well as information about the related cultural events(near events, food, attractions) that is needed by the users. The team also discussed about the main flow of the system that later will be used to create the low-fidelity prototype. 
 
-![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:01.jpg)
-![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/19-09-18:02.jpg)
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/19-09-18:01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/19-09-18:02.jpg)
 
 All team members were assigned to design a specific application page that has been assigned to on a paper. It will then discussed again and combined by the designer to make the whole low-fidelity prototype. The design is transferred from a piece of paper to a computerised low-fidelity design by the designer.
 
@@ -86,9 +86,9 @@ The initial wireframe feedback was good from the tutors, the application accompl
 
 During the workshop we developed our testing plan for the upcoming set of interviews. 
 
-![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:01.jpg)
-![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:02.jpg)
-![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/04-10-18:03.jpg)
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/04-10-18:01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/04-10-18:02.jpg)
+![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/04-10-18:03.jpg)
 
 
 ## Week 11 - User testing
@@ -106,7 +106,7 @@ Feedback showed that a picture only helps people to better imagine what is it li
 
 **Video**
 
-Users were more pleased with the video content. Stating that they prefered video over photo’s because it gave them more information about the event. It included more of the senses and therefore gave more of an immersive experience. A key point was that immersive was dependant on the quality of the video. If the video was high quality it was more appealing to user’s and made them want to attend the event in person. 
+Users were more pleased with the video content. Stating that they preferred video over photo’s because it gave them more information about the event. It included more of the senses and therefore gave more of an immersive experience. A key point was that immersive was dependant on the quality of the video. If the video was high quality it was more appealing to user’s and made them want to attend the event in person. 
 
 **360 Video**
 
@@ -130,14 +130,14 @@ From the interviews we have found that 360 video is the best method of immersion
 ### Mockup
 From wireframe feedback, our designer created the mockup.
 
-![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/mockup.png)
+![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/mockup.png)
 
 
 ### Digital prototype  
 
 Start the prototype project with [Vue Cli](https://cli.vuejs.org/), which helped us to quickly develop the base of project. Using [Vue Router](https://router.vuejs.org/), create some base pages referencing Mockup, Home page, EventList page, EventCover page, EventInfo page, EventPage page, LocalEvent page. In this meeting, we shared the developing prototype tasks by these pages. After we created these base pages, we built and uploaded it on GitHub. Then we used the GitHub pages for the prototype being accessible on the Internet.
 
-![Image05](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Meetings/digitalPrototype.jpeg)
+![Image05](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/digitalPrototype.jpeg)
 
 
 ## Week 12 Workshop (Thursday 18/10/2018)
@@ -159,4 +159,4 @@ The final showcase was a great success for us. Everyone was very nice and gave g
 
 
 
-![Design Showcase](https://github.com/deco3500-2018/Bridgimon/blob/8920a59c292704ce0faf570f7d0f59817698a0bb/20181024_181732.jpg)
+![Design Showcase](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-1.jpg)
