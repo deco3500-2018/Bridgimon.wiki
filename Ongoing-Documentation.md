@@ -158,10 +158,10 @@ We ended the discussion the poster that we should prepare for the showcase inclu
 The final showcase was a great success for us. Everyone was very nice and gave great compliments on your concept. We will be looking to make final adjustments before final submission.
 
 
-![image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-5.jpg)
+![image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-5.JPG)
 
 ![image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-1.jpg)
 
-![image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-3.jpg)
+![image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-3.jpeg)
 
-![image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-4.jpg)
+![image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Showcase-4.jpeg)
