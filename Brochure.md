@@ -37,4 +37,4 @@ The objective of the design process is to set a deadline for tasks that need to 
 
 ## Final Design 
 
-![](https://github.com/deco3500-2018/Bridgimon/blob/master/brochure-deco3500.png)
+![](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Brochure-DECO3500.png)
