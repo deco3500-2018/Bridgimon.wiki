@@ -12,6 +12,7 @@
 ![](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Brochure-DECO3500.png)
 ## Team Website
 ![Promotional](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Promotional.png)
+![QR Code](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/QRCode.png)
 
 ## Project Summary
 
