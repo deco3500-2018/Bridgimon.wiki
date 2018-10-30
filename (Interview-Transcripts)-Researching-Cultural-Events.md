@@ -1,3 +1,12 @@
+## **Insights**
+* The food is really important
+* The attractions is really important
+* The best way to experience it is to experience it for yourself
+* The general knowledge people have of Chinese New Year is quite shallow and only comes from things they have heard from other people
+* People are interested in Chinese New Year, which also means they are interested in cultures other than their own.
+
+
+
 ### **DITTO (Jakarta, Indonesia)**
 
 **Q: What cultural event first comes to mind when you think of China?**
