@@ -17,6 +17,8 @@ The meaning of connecting across distances here is in the sense that people who 
 ## Persona, Storyboard, and Task Flow
 Persona & Storyboard was gathered from the interviews that were conducted to gather the initial requirements for cultural events. The data gathered were analyzed to find the same traits amongst the data, all the insights are then turned into the task flow and system requirements. The data is used to create the persona & storyboard.
 
+***
+
 * Name: Kim Phan 
 * Age: 19
 * Occupation: Students
@@ -34,6 +36,8 @@ Persona & Storyboard was gathered from the interviews that were conducted to gat
 * Goals: Travel around the world, See the culture each country has
 
 * Storyboard: Don is originally coming from Australia. He is a traveller freak. It was the 1st of February, but Don has broke his leg due to a bicycle accident. He really wants to go to China to see and celebrate Chinese new year, but his condition won't allow him. So he downloaded iCulture, to see the cultural events that iCulture provide.
+
+***
 
 From the persona that was made, the team is now able to create the task flow that the users need. 
 
