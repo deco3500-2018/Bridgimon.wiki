@@ -8,6 +8,7 @@
 #### [Chinese New Year Content](https://github.com/deco3500-2018/Bridgimon/wiki/Proof-of-Concept-Content)
 
 # Design Process
+#### [Overview](https://github.com/deco3500-2018/Bridgimon/wiki/Overview)
 #### [Weekly Meetings](https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation)
 #### [Iterations](https://github.com/deco3500-2018/Bridgimon/wiki/Iterations)
 
