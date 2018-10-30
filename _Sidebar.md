@@ -3,6 +3,7 @@
 
 # Research & Interviews
 #### [Cultural Events](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcripts)-Researching-Cultural-Events)
+#### [Chinese New Year Content](https://github.com/deco3500-2018/Bridgimon/wiki/Proof-of-Concept-Content)
 #### [Wireframe Testing](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Wireframe-Testing)
 #### [360 Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR)
 
