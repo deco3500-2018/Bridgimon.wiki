@@ -1,3 +1,13 @@
+### **Insights**
+* “Events Near You” was hard to find
+*  “Local Events” section shouldn’t be in a different section
+* “The World” section was confusing. “I was not sure if those were events being held in China or they were events originating from China?” (User 2)
+*  Improved Colour Scheme
+*  “The World” could be changed to “Events”
+*  A search bar in the events page
+*  Events near you could be offered a list format
+
+
 ### **User 1**
 
 * Task 1: Please find a video / food / attraction of Chinese New Year  (COMPLETED)
@@ -163,4 +173,3 @@ A: For introducing cultural differences throughout the world to make people near
 
 **Q: Do you think it is suitable for the problem we are trying to solve?**
 A: I think it is not really suitable and should be the other way around. Foreigners should have to learn about the local’s culture to help acculturation and adaptation.
-
