@@ -24,7 +24,10 @@ Persona & Storyboard was gathered from the interviews that were conducted to gat
      
 * Storyboard: Kim went to Australia to pursue his Bachelor degree. He originally comes from China. Then he wants to make friends with new people in his new campus, but he struggles with it. He downloaded iCulture, and since then he's able to easily tell his friends about his background and culture.
 
-        --------------
+
+***
+
+
 * Name: Don Joe
 * Age: 23
 * Occupation: Traveler
