@@ -1,4 +1,7 @@
 # **Home**
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/sample01.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/Songkran/sample01.jpg)
+![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/StPatricksDay/sample01.jpg)
 ### Popular Events
 * Chinese New Year
 * Songkran
