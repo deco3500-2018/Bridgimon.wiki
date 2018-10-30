@@ -4,11 +4,11 @@ For the showcase that was held on the 24th of October 2018, the team prepared a 
 
 The team also created a custom QR Code which guests could scan with their phones to be directed to the promotional website. This way, we provided two simple methods that guests could use to access the promotional website which houses the proof of concept prototype.
 
-QR Code:
+**QR Code:**
 
 ![QR Code](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/QRCode.png)
 
-Poster:
+**Poster:**
 
 ![Promotional](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/Documentation/Promotional.png)
 
