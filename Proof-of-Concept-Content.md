@@ -63,8 +63,11 @@ Chinese New Year celebrations, also known as the Spring Festival, in China start
 * **History** Legends about the origin of Lantern Festival abound – from mythical cranes descending from the heavens to vengeful gods with herds of fire-breathing dragons – but one story rings truest to our hungry ears, and it is conveniently the one that explains how tangyuan came to be part of the myth.  During the Han Dynasty (206 B.C. – A.D. 220), a girl named Yuan Xiao was taken from her home when she was very young to serve the emperor by making the best tangyuan in the kingdom. She hadn’t seen her family during all her years of servitude, and her homesickness had driven her to thoughts of suicide when one of the emperor’s advisors, Dong Fangshuo, found her weeping next to a well, contemplating her final leap. The kind mandarin heard her story and swore he would find a way to reunite her with her family.  To make good on his promise, Dong Fangshuo took over the street stall of a soothsayer and began foretelling that the God of Fire would send an inferno to burn down the capital on the fifteenth day of the first lunar month. The citizens of the capital panicked, and soon the emperor heard tell of the coming catastrophe, so he sent for his trusted advisor: Dong Fangshuo. The faux fortune-teller told the emperor that if the city were to set off fireworks and hang red lanterns on the fifteenth day of the month, it would look aflame and thereby appease the God of Fire. He also mentioned that the god’s favorite snack was glutinous rice balls, and that an offering of Yuan Xiao’s tangyuan wouldn’t hurt, either. The emperor agreed and invited his kingdom to take part in the celebration. Yuan Xiao’s family came to the capital to join in the festivities, where they were reunited with their daughter. And they all lived happily ever after.
 
 ![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/dumplings.jpg)
+
 ![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/ricecake.jpg)
+
 ![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/fish.jpg)
+
 ![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/riceball.jpg)
 
 
@@ -88,3 +91,11 @@ Chinese New Year celebrations, also known as the Spring Festival, in China start
 * Red envelopes always contain money in China, and are given, most commonly, to kids from their parents, grandparents, and others as Chinese New Year gifts.  They are called hongbao in Mandarin and lai see in Cantonese. The term “red packets” has also come into common use, though hongbao look and function more like envelopes than packets.
 
 * **History** Chinese people love the color red, and regard red as the symbol of energy, happiness and good luck. Sending red envelopes is a way to send good wishes and luck (as well as money).  Actually, the significance of red envelopes is the red paper, not the money inside. Wrapping money in red envelopes is expected to bestow more happiness and blessings on the receivers. Hence, it is impolite to open a red envelope in front of the person who gives it to you.  In China, the red envelope is called yasui qian (压岁钱 /yaa-sway chyen/), which means 'suppressing ghosts money'. Those who receive a red envelope are wished another safe and peaceful year.
+
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/liondance.jpg)
+
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/dragondance.jpg)
+
+![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/fireworks.jpg)
+
+![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/redenvelopes.jpg)
