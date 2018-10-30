@@ -7,7 +7,6 @@
 #### [360 Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR)
 
 # Design Process
-#### [Overview](https://github.com/deco3500-2018/Bridgimon/wiki/Design-Process-Overview)
 #### [Weekly Meetings](https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation)
 #### [Iterations](https://github.com/deco3500-2018/Bridgimon/wiki/Iterations)
 
