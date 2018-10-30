@@ -13,7 +13,7 @@
 # Promotional Material
 #### [Brochure](https://github.com/deco3500-2018/Bridgimon/wiki/Brochure)
 #### [Poster](https://github.com/deco3500-2018/Bridgimon/wiki/Poster)
-#### [Promotional Website](https://github.com/deco3500-2018/Bridgimon/wiki/Promotional)
+#### [Promotional Website](https://github.com/deco3500-2018/Bridgimon/wiki/Promotional-Website)
 
 ***
 
