@@ -62,9 +62,9 @@ Go to this link [bit.ly/iCulture2018](bit.ly/iCulture2018) , and choose to try t
 
 The design process of iCulture consisted of many phases throughout the course of the DECO3500. The first of these phases was Idea generation & brain-storming, which the results can be found in the [Proposal](https://github.com/deco3500-2018/Bridgimon/wiki/Proposal) section of our WIKI page. After we were set on our theme dan domain space, we started to conduct further research revolving our domain and our project. The results of which can be found in the [Cultural Events](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcripts)-Researching-Cultural-Events) and [Video/VR](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Video---360--VR) sections of our WIKI page. The team also conducted tests on the wireframes that were developed which can be found in the [Wireframe Testing](https://github.com/deco3500-2018/Bridgimon/wiki/(Interview-Transcript)-Wireframe-Testing)
 
-With the data that was gathered and the insights that were collected, the team was able to started developing iCulture. The process of development consisted on three interations which is discussed in detail in the [Iterations](https://github.com/deco3500-2018/Bridgimon/wiki/Iterations) section of our WIKI page.
+With the data that was gathered and the insights that were collected, the team was able to started developing iCulture. The process of development consisted of three iterations which is discussed in detail in the [Iterations](https://github.com/deco3500-2018/Bridgimon/wiki/Iterations) section of our WIKI page.
 
-The team also held weekly meetings, be it in the in-class workshops, outside-class meetings, our peer programming sessions. All of the results and insights that were gathered from these weekly meetings were documented in the [Weekly Meetings](https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation) section of our WIKI page.
+The team also held weekly meetings, be it in the in-class workshops, outside-class meetings, our peer programming sessions. All of the our activities, results, insights, decisions, and our ideas that were gathered from these weekly meetings were documented in the [Weekly Meetings](https://github.com/deco3500-2018/Bridgimon/wiki/Ongoing-Documentation) section of our WIKI page.
 
 
 ## Development Process
