@@ -1,7 +1,4 @@
 # **Home**
-![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/sample01.jpg)
-![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/Songkran/sample01.jpg)
-![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/StPatricksDay/sample01.jpg)
 ### Popular Events
 * Chinese New Year
 * Songkran
@@ -64,6 +61,12 @@ Chinese New Year celebrations, also known as the Spring Festival, in China start
 * Tangyuan – also known as yuánxiāo, after the holiday on which they are eaten – are often referred to in English as glutinous rice balls because their main ingredient is flour made from “glutinous” or “sticky” rice. Traditionally, the balls come stuffed with sweet black sesame paste, although the fillings can vary; the Shanghainese, for example, also like to put a savory spin on the dumplings by making a version with pork.
 
 * **History** Legends about the origin of Lantern Festival abound – from mythical cranes descending from the heavens to vengeful gods with herds of fire-breathing dragons – but one story rings truest to our hungry ears, and it is conveniently the one that explains how tangyuan came to be part of the myth.  During the Han Dynasty (206 B.C. – A.D. 220), a girl named Yuan Xiao was taken from her home when she was very young to serve the emperor by making the best tangyuan in the kingdom. She hadn’t seen her family during all her years of servitude, and her homesickness had driven her to thoughts of suicide when one of the emperor’s advisors, Dong Fangshuo, found her weeping next to a well, contemplating her final leap. The kind mandarin heard her story and swore he would find a way to reunite her with her family.  To make good on his promise, Dong Fangshuo took over the street stall of a soothsayer and began foretelling that the God of Fire would send an inferno to burn down the capital on the fifteenth day of the first lunar month. The citizens of the capital panicked, and soon the emperor heard tell of the coming catastrophe, so he sent for his trusted advisor: Dong Fangshuo. The faux fortune-teller told the emperor that if the city were to set off fireworks and hang red lanterns on the fifteenth day of the month, it would look aflame and thereby appease the God of Fire. He also mentioned that the god’s favorite snack was glutinous rice balls, and that an offering of Yuan Xiao’s tangyuan wouldn’t hurt, either. The emperor agreed and invited his kingdom to take part in the celebration. Yuan Xiao’s family came to the capital to join in the festivities, where they were reunited with their daughter. And they all lived happily ever after.
+
+![Image01](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/dumplings.jpg)
+![Image02](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/ricecake.jpg)
+![Image03](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/fish.jpg)
+![Image04](https://github.com/deco3500-2018/Bridgimon/blob/master/iCulture/src/assets/sample_events/ChineseNewYear/riceball.jpg)
+
 
 ## Attractions
 ### Lion Dance
