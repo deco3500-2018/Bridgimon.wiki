@@ -1,7 +1,7 @@
 ### **Insights**
 * “Events Near You” was hard to find
 *  “Local Events” section shouldn’t be in a different section
-* “The World” section was confusing. “I was not sure if those were events being held in China or they were events originating from China?” (User 2)
+* “The World” section was confusing. “I was not sure if those were events being held in China or they were events originating from China?”
 *  Improved Colour Scheme
 *  “The World” could be changed to “Events”
 *  A search bar in the events page
